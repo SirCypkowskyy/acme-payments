@@ -20,11 +20,11 @@ Acme Payments needs Python 3.12 or newer.
 
 ### Docker
 
-Pull the image and start the sandbox:
+Pull the image and start the sandbox. Images are published for every release:
 
 ```bash
-docker pull registry.acme.invalid/payments:1.3
-docker run --rm -p 8080:8080 registry.acme.invalid/payments:1.3
+docker pull registry.acme.invalid/payments:1.4
+docker run --rm -p 8080:8080 registry.acme.invalid/payments:1.4
 ```
 
 #### Troubleshooting
