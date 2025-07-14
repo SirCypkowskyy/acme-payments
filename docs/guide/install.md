@@ -31,6 +31,14 @@ docker run --rm -p 8080:8080 registry.acme.invalid/payments:1.4
 
 If the port is taken, pick another one with `-p 9090:8080`.
 
+### Podman
+
+The image also runs rootless:
+
+```bash
+podman run --rm -p 8080:8080 registry.acme.invalid/payments:2.0-rc1
+```
+
 ### From source
 
 Clone the repository and install it in editable mode:
